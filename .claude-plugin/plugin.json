@@ -2,7 +2,7 @@
   "name": "ikumihost-plugin",
   "displayName": "IkumiHost",
   "description": "Publish and update your website by asking Claude. Hosting, SSL, a global CDN and your own web address, handled for you.",
-  "version": "2.0.30",
+  "version": "2.1.0",
   "license": "MIT",
   "homepage": "https://ikumihost.com",
   "documentationUrl": "https://ikumihost.com/help/connect-claude",
